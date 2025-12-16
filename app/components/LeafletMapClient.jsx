@@ -15,7 +15,6 @@ export default function LeafletMap({ cars }) {
   return (
     <MapContainer center={[32.0279, 55.688]} zoom={6} className="w-full h-full">
       <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={18} />
-
       {cars.map((car) => (
         <Marker key={car.id} position={[car.lat, car.lng]} icon={customIcon}>
           <Popup>

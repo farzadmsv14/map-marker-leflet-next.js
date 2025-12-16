@@ -1,5 +1,5 @@
 import Image from "next/image";
-import MapMarkerClient from "./components/MapMarker.client";
+import MapMarkerClient from "./components/MapMarkerClient";
 
 export default function Home() {
   return (
